@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#120f18" />
+    <meta name="description" content="Portfólio de Maria Eduarda Gonçalves Santos, estudante de Sistemas de Informação com foco em dados, automação e IA generativa." />
+    <title>Maria Eduarda Gonçalves Santos | Portfólio</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <a class="brand" href="#inicio" aria-label="Maria Eduarda, início">
+          <span class="mark">m<i>.</i></span>
+          <span class="brand-name">Maria Eduarda<br />Gonçalves Santos</span>
+        </a>
+        <p class="sidebar-role">Estudante de Sistemas de Informação. Dados, automação e IA generativa.</p>
+        <nav class="side-nav" aria-label="Seções">
+          <a href="#projetos"><span>01</span>Projetos</a>
+          <a href="#sobre"><span>02</span>Sobre</a>
+          <a href="#competencias"><span>03</span>Repertório</a>
+          <a href="#trajetoria"><span>04</span>Percurso</a>
+          <a href="#contato"><span>05</span>Contato</a>
+        </nav>
+        <div class="sidebar-foot">
+          <span>Rio de Janeiro, RJ</span>
+          <button class="copy-email" type="button" data-email="dudagss66@gmail.com">dudagss66@gmail.com</button>
+        </div>
+      </aside>
+
+      <main class="content">
+        <section class="hero" id="inicio">
+          <div class="hero-copy">
+            <p class="kicker">Portfólio · 2026</p>
+            <h1>Estou aprendendo a transformar <em>ideias</em> em sistemas que funcionam.</h1>
+            <p class="hero-lead">Um caderno de projetos em construção, entre dados, código e ideias que merecem sair do papel.</p>
+            <div class="hero-actions">
+              <a class="button" href="#projetos">Ver projetos</a>
+              <a class="text-link" href="mailto:dudagss66@gmail.com">Escrever para mim <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+
+          <figure class="hero-panel" aria-label="Exemplo do pipeline de limpeza de dados documentado no README">
+            <figcaption class="panel-top">
+              <span>pipeline / vendas.csv</span>
+              <span class="live"><i></i>exemplo do README</span>
+            </figcaption>
+            <div class="flow" data-cycle>
+              <div class="node"><span class="glyph">▤</span><small>entrada</small></div>
+              <span class="link"></span>
+              <div class="node is-active"><span class="glyph">⌘</span><small>validar</small></div>
+              <span class="link"></span>
+              <div class="node"><span class="glyph">✓</span><small>dados limpos</small></div>
+            </div>
+            <dl class="counts">
+              <div><dt>registros</dt><dd data-count="9">09</dd></div>
+              <div><dt>válidos</dt><dd data-count="7" class="ok">07</dd></div>
+              <div><dt>pendente</dt><dd data-count="1">01</dd></div>
+              <div><dt>suspeito</dt><dd data-count="1" class="warn">01</dd></div>
+            </dl>
+          </figure>
+
+          <dl class="facts">
+            <div><dt>Curso</dt><dd>Sistemas de Informação, Uninter</dd></div>
+            <div><dt>Conclusão prevista</dt><dd>Setembro de 2029</dd></div>
+            <div><dt>Foco</dt><dd>Engenharia de dados e automação</dd></div>
+            <div><dt>Inglês</dt><dd>Intermediário</dd></div>
+          </dl>
+        </section>
+
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <span>Engenharia de dados</span><b>✳</b><span>Automação</span><b>✳</b><span>IA generativa</span><b>✳</b><span>Aprendizado contínuo</span><b>✳</b>
+            <span>Engenharia de dados</span><b>✳</b><span>Automação</span><b>✳</b><span>IA generativa</span><b>✳</b><span>Aprendizado contínuo</span><b>✳</b>
+          </div>
+        </div>
+
+        <section class="block" id="projetos">
+          <header class="block-head">
+            <p class="kicker">01 · Trabalhos selecionados</p>
+            <h2>Projetos</h2>
+          </header>
+
+          <article class="project">
+            <div class="project-visual">
+              <span class="visual-tag">Projeto 01</span>
+              <div class="flow" data-cycle>
+                <div class="node"><span class="glyph">▤</span><small>entrada</small></div>
+                <span class="link"></span>
+                <div class="node is-active"><span class="glyph">⌘</span><small>validar</small></div>
+                <span class="link"></span>
+                <div class="node"><span class="glyph">✓</span><small>dados limpos</small></div>
+              </div>
+              <p class="visual-caption">ETL · Python</p>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Engenharia de dados · Python e pandas</p>
+              <h3>Pipeline de limpeza de dados</h3>
+              <p>Ferramenta de linha de comando para auditar arquivos CSV de vendas e gerar uma saída confiável. Remove duplicatas, verifica valores ausentes e regras de negócio, como quantidade ou preço menor ou igual a zero, e classifica cada registro como <strong>VÁLIDO</strong>, <strong>PENDENTE</strong> ou <strong>SUSPEITO</strong>.</p>
+              <p class="example">No exemplo do README, 9 linhas resultam em 7 válidas, 1 pendente e 1 suspeita.</p>
+              <ul class="tags"><li>Python 3</li><li>pandas</li><li>CSV</li><li>Qualidade de dados</li></ul>
+              <details>
+                <summary>Ver etapas e regras de validação</summary>
+                <ol class="steps">
+                  <li><b>Ingestão e inspeção.</b> Lê o CSV e verifica dimensões, tipos e amostras.</li>
+                  <li><b>Auditoria.</b> Conta nulos, procura duplicatas e sinaliza quantidades ou preços menores ou iguais a zero.</li>
+                  <li><b>Limpeza e classificação.</b> Remove duplicatas, marca produto ausente como PENDENTE e quantidade inválida como SUSPEITO.</li>
+                  <li><b>Exportação.</b> Filtra os VÁLIDOS e grava vendas_validas.csv sem índice.</li>
+                </ol>
+                <p class="note"><b>Arquivos:</b> analisevendas.py faz o tratamento e a classificação; analise.py explora o conjunto e verifica duplicidade geral e da chave id_venda.</p>
+              </details>
+              <a class="repo" href="https://github.com/Madoard/python-data-cleaning-pipeline" target="_blank" rel="noreferrer">Ver repositório e README <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project reverse">
+            <div class="project-visual">
+              <span class="visual-tag">Projeto 02</span>
+              <div class="schema">
+                <div class="table">
+                  <header>TÉCNICO</header>
+                  <p><i>idTecnico</i> PK</p><p>nome</p><p>especialidade</p>
+                </div>
+                <span class="schema-line"></span>
+                <div class="table table-second">
+                  <header>ORDEM SERVIÇO</header>
+                  <p><i>idOrdem</i> PK</p><p><i>idCliente</i> FK</p><p>prioridade</p>
+                </div>
+              </div>
+              <p class="visual-caption">MER · MySQL</p>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Banco de dados · MySQL e SQL</p>
+              <h3>Modelagem relacional e consultas analíticas</h3>
+              <p>Projeto em duas frentes: um MER para gestão industrial (projetos, funcionários, departamentos, peças, almoxarifados e fornecedores) e a implementação MySQL de assistência técnica e ordens de serviço no banco Empresa.</p>
+              <p>O script cria as tabelas <code>Tecnico</code>, <code>Cliente</code>, <code>Servico</code>, <code>Finalizacao</code>, <code>OrdemServico</code> e <code>OrdemServico_Servico</code>, carrega dados e reúne consultas de serviços, ordens abertas, subtotais e faturamento por ordem.</p>
+              <ul class="tags"><li>MySQL</li><li>MER</li><li>DDL · DML · DQL</li></ul>
+              <a class="repo" href="https://github.com/madoard/sql-relational-database-modeling" target="_blank" rel="noreferrer">Ver repositório e README <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-visual">
+              <span class="visual-tag">Projeto 03</span>
+              <div class="terminal" aria-hidden="true">
+                <div class="term-top"><i></i><i></i><i></i><span>contatos.py</span></div>
+                <div class="term-body">
+                  <p><b>01</b> agenda = [ ]</p>
+                  <p><b>02</b> cadastrar(id, dados)</p>
+                  <p><b>03</b> consultar(id / setor)</p>
+                  <p><b>04</b> remover(id)</p>
+                  <p><b>05</b> menu: 1 a 4<span class="caret"></span></p>
+                </div>
+              </div>
+              <p class="visual-caption">CLI · Python</p>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Aplicação de terminal · Python</p>
+              <h3>Gerenciador de contatos</h3>
+              <p>Agenda de terminal que mantém os contatos em memória, com ID, nome, atividade ou cargo e telefone. Permite cadastrar, consultar todos ou buscar por ID e por atividade ou setor, sem diferenciar maiúsculas de minúsculas, além de remover por ID e validar as opções do menu.</p>
+              <ul class="tags"><li>Python 3</li><li>Listas</li><li>Dicionários</li><li>CLI</li></ul>
+              <a class="repo" href="https://github.com/Madoard/Madoard-python-contact-list-manager" target="_blank" rel="noreferrer">Ver repositório e README <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project reverse">
+            <div class="project-visual">
+              <span class="visual-tag">Projeto 04 · em andamento</span>
+              <div class="orbit" aria-hidden="true">
+                <span class="ring ring-a"></span>
+                <span class="ring ring-b"></span>
+                <span class="core">✳</span>
+                <span class="pill p1">atenção</span>
+                <span class="pill p2">escolhas</span>
+                <span class="pill p3">equilíbrio</span>
+              </div>
+              <p class="visual-caption">Aprender jogando</p>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Projeto principal · Jogo educativo · Roblox</p>
+              <h3>Nave Encephalon</h3>
+              <p>Uma experiência sci-fi interativa para o público jovem. A bordo da nave, o NPC Accumbens e um holograma cerebral guiam o jogador contra a “Dopamina Barata”, a metáfora do jogo para estímulos rápidos, notificações constantes e recompensas imediatas.</p>
+              <p>A missão é recuperar cinco setores corrompidos que traduzem conceitos de neurociência em desafios de atenção, hábitos, emoções e segurança digital. Os emblemas conquistados abrem o confronto final com <strong>O Algoritmo</strong>.</p>
+              <ul class="tags"><li>Luau</li><li>Cliente–servidor</li><li>Game design</li><li>Neurociência</li></ul>
+              <details>
+                <summary>Explorar os cinco setores e a arquitetura</summary>
+                <ol class="steps">
+                  <li><b>Reator de Notificação</b> (Núcleo Accumbens). Filtrar notificações simuladas e estabilizar o reator em 70%.</li>
+                  <li><b>Sala de Controle</b> (Córtex Pré-Frontal). Resolver puzzles sequenciais enquanto pop-ups disputam o foco.</li>
+                  <li><b>Cristais de Memória</b> (Hipocampo). Trocar três hábitos digitais prejudiciais por rotinas saudáveis equivalentes.</li>
+                  <li><b>Baía do Alarme</b> (Amígdala). Cuidar da barra de ansiedade a cada 10 segundos, usando atividades offline.</li>
+                  <li><b>Escudo da Estação</b> (pensamento crítico digital). Classificar quatro cenários cronometrados como seguros ou ameaças.</li>
+                  <li><b>Chefe final, O Algoritmo.</b> Encontro sobre compulsão e autorregulação, desbloqueado pelos cinco emblemas.</li>
+                </ol>
+                <p class="note"><b>Por dentro:</b> arquitetura cliente-servidor desacoplada em Luau. O GameManager conduz a progressão dos emblemas; o DopamineEngine calcula estabilidade do reator, ansiedade e combos; o servidor valida ações e persiste os emblemas. Pesquisa, fluxo de setores e roteiro estão concluídos; os sistemas centrais e as interfaces seguem em implementação iterativa.</p>
+              </details>
+              <a class="repo" href="https://github.com/Madoard/roblox-encephalon-neuro-game" target="_blank" rel="noreferrer">Ver repositório e README <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </section>
+
+        <section class="block" id="sobre">
+          <header class="block-head">
+            <p class="kicker">02 · Um pouco sobre mim</p>
+            <h2>Sobre</h2>
+          </header>
+          <div class="about">
+            <p class="lead">Sou graduanda de Sistemas de Informação, apaixonada por transformar ideias em projetos reais, unindo código, lógica e comportamento humano.</p>
+            <div class="prose">
+              <p>Direciono meus estudos para a área de dados, construindo base em programação, bancos de dados, modelagem de sistemas e inteligência artificial. Priorizo a aplicação prática dos conceitos e a organização técnica dos projetos.</p>
+              <p>Atualmente desenvolvo o <strong>Nave Encephalon</strong>, uma experiência educativa no Roblox inspirada em neurociência, sistema de recompensa, formação de hábitos e mecanismos de vício. A ideia é explorar como a tecnologia pode favorecer saúde mental e aprendizado consciente.</p>
+              <p>Fora do código, a liderança de um grupo de jovens e a organização de eventos comunitários fortaleceram competências que levo para qualquer equipe: escuta ativa, comunicação clara, responsabilidade e engajamento em torno de um objetivo comum.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="block" id="competencias">
+          <header class="block-head">
+            <p class="kicker">03 · Ferramentas e prática</p>
+            <h2>Repertório</h2>
+          </header>
+          <div class="stack">
+            <div class="stack-row">
+              <div class="stack-head"><span class="skill-n">01</span><h3>Linguagens</h3></div>
+              <ul class="chips"><li>Python</li><li>Java</li><li>SQL</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+            </div>
+            <div class="stack-row">
+              <div class="stack-head"><span class="skill-n">02</span><h3>Dados e bancos</h3></div>
+              <ul class="chips"><li>pandas</li><li>ETL</li><li>MySQL</li><li>SQLite</li><li>MER</li><li>DER</li></ul>
+            </div>
+            <div class="stack-row">
+              <div class="stack-head"><span class="skill-n">03</span><h3>Engenharia de software</h3></div>
+              <ul class="chips"><li>Orientação a objetos</li><li>Modelagem de sistemas</li><li>Levantamento de requisitos</li></ul>
+            </div>
+            <div class="stack-row">
+              <div class="stack-head"><span class="skill-n">04</span><h3>Ferramentas</h3></div>
+              <ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li><li>PyCharm</li><li>Eclipse</li><li>Figma</li><li>Pacote Office</li></ul>
+            </div>
+            <div class="stack-row is-learning">
+              <div class="stack-head"><span class="skill-n">05</span><h3>Em aprendizado</h3></div>
+              <ul class="chips"><li>Análise de dados com Python</li><li>SAP / ABAP</li></ul>
+              <span class="learn-line"><i></i></span>
+            </div>
+          </div>
+        </section>
+
+        <section class="block" id="trajetoria">
+          <header class="block-head">
+            <p class="kicker">04 · Caminho até aqui</p>
+            <h2>Percurso</h2>
+          </header>
+          <ol class="timeline">
+            <li>
+              <span class="when">2021 — 2023</span>
+              <div>
+                <p class="project-type">Experiência voluntária</p>
+                <h3>Líder de Jovens</h3>
+                <p>Liderança e organização de equipe, cronogramas, divisão de tarefas, comunicação e orçamento de eventos. Condução de reuniões, ensaios e apresentações musicais e coreografias, com decisões construídas em equipe.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">Em curso</span>
+              <div>
+                <p class="project-type">Formação acadêmica</p>
+                <h3>Bacharelado em Sistemas de Informação</h3>
+                <p>Centro Universitário Internacional Uninter. Previsão de conclusão em setembro de 2029.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">Contínuo</span>
+              <div>
+                <p class="project-type">Aprendizado</p>
+                <h3>Um passo de cada vez</h3>
+                <p>Prática com projetos, resolução de problemas e novas ferramentas na interseção entre dados e tecnologia.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="block contact" id="contato">
+          <header class="block-head">
+            <p class="kicker">05 · Um próximo passo?</p>
+            <h2>Vamos conversar<em>.</em></h2>
+          </header>
+          <p class="lead">Estou aberta a trocar ideias, aprender e conhecer oportunidades em dados e tecnologia.</p>
+          <a class="mail-big" href="mailto:dudagss66@gmail.com">dudagss66@gmail.com <span aria-hidden="true">↗</span></a>
+          <div class="contact-actions">
+            <a class="button" href="https://wa.me/5521989090631" target="_blank" rel="noreferrer">Chamar no WhatsApp (21) 98909-0631 <span aria-hidden="true">↗</span></a>
+          </div>
+          <ul class="contact-links">
+            <li><a href="https://github.com/Madoard" target="_blank" rel="noreferrer"><span>GitHub</span> github.com/Madoard <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.linkedin.com/in/eduarda-gonçalves" target="_blank" rel="noreferrer"><span>LinkedIn</span> linkedin.com/in/eduarda-gonçalves <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </section>
+
+        <footer class="site-footer">
+          <span>Maria Eduarda Gonçalves Santos · 2026</span>
+          <a href="#inicio">Voltar ao início ↑</a>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
